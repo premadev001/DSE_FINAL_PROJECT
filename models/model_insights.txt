@@ -1,0 +1,28 @@
+THE AMERICAN WAGE LANDSCAPE
+RQ3: MACHINE LEARNING FINDINGS
+
+Selected model: Gradient Boosting
+Selected feature set: Full
+Cross-validation MAE: $257.51
+Cross-validation MAE standard deviation: $16.78
+Test MAE: $265.82
+Test RMSE: $506.24
+Test R-squared: 0.3560
+Median baseline test MAE: $366.18
+Improvement over baseline: +27.41%
+Mean residual (actual minus predicted): $78.59
+
+Model selection was based on grouped cross-validation, not test performance.
+
+FEATURE IMPORTANCE
+Largest individual permutation importance: Industry, increase in MAE = $90.77.
+Largest grouped permutation importance: Workplace characteristics, increase in MAE = $136.46.
+
+LIMITATIONS
+Predictions represent county-industry average weekly wages, not individual salaries.
+The model uses disclosed 2024 records only.
+The model is not a future wage forecast.
+Feature importance does not establish causation.
+Correlated features can affect individual permutation importance estimates.
+Predictions outside the training data range may be unreliable.
+County grouping does not remove all geographic dependence between nearby counties.

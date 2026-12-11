@@ -1,0 +1,804 @@
+
+/* =========================================
+   THE AMERICAN WAGE LANDSCAPE
+   GLOBAL DESIGN SYSTEM
+========================================= */
+
+:root {
+    --navy: #17324D;
+    --blue: #0072B2;
+    --green: #009E73;
+    --orange: #E69F00;
+
+    --background: #F1F5F9;
+    --white: #FFFFFF;
+    --text: #26384A;
+    --muted: #64748B;
+    --border: #DCE4EC;
+
+    --shadow: 0 4px 18px rgba(23, 50, 77, 0.07);
+    --radius: 12px;
+}
+
+
+/* =========================================
+   GLOBAL STYLES
+========================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--background);
+    color: var(--text);
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    color: var(--navy);
+    font-weight: 650;
+}
+
+a {
+    color: var(--blue);
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.dashboard-wrapper {
+    min-height: 100vh;
+}
+
+
+/* =========================================
+   HERO HEADER
+========================================= */
+
+.hero {
+    background: linear-gradient(
+        120deg,
+        #10283E 0%,
+        #17324D 55%,
+        #245B7A 100%
+    );
+
+    color: white;
+
+    padding: 46px max(24px, 5vw) 40px;
+
+    border-bottom: 5px solid var(--blue);
+}
+
+.hero-eyebrow {
+    color: #A9C7DF;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+    margin-bottom: 12px;
+}
+
+.hero-title {
+    color: white;
+    font-size: clamp(30px, 4vw, 52px);
+    font-weight: 750;
+    letter-spacing: -1.5px;
+    line-height: 1.15;
+    margin-bottom: 15px;
+}
+
+.hero-subtitle {
+    font-size: clamp(15px, 1.8vw, 20px);
+    color: #D9E8F5;
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+
+.hero-description {
+    max-width: 850px;
+    color: #D4E2EE;
+    font-size: 15px;
+    margin-bottom: 22px;
+}
+
+.hero-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.hero-tags span {
+    background: rgba(255, 255, 255, 0.09);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+
+    color: white;
+
+    border-radius: 6px;
+    padding: 6px 12px;
+
+    font-size: 12px;
+}
+
+
+/* =========================================
+   MAIN DASHBOARD
+========================================= */
+
+.dashboard-main {
+    max-width: 1700px;
+
+    margin: 0 auto;
+
+    padding: 28px 30px 45px;
+}
+
+.dashboard-navigation {
+    min-width: 0;
+}
+
+
+/* =========================================
+   KEY PERFORMANCE INDICATORS
+========================================= */
+
+.kpi-grid {
+    display: grid;
+
+    grid-template-columns: repeat(
+        4,
+        minmax(0, 1fr)
+    );
+
+    gap: 18px;
+
+    margin-bottom: 25px;
+}
+
+.kpi-card {
+    background: var(--white);
+
+    border: 1px solid var(--border);
+    border-top: 3px solid var(--blue);
+
+    border-radius: var(--radius);
+
+    padding: 21px;
+
+    box-shadow: var(--shadow);
+
+    min-width: 0;
+}
+
+.kpi-label {
+    color: var(--muted);
+
+    font-size: 12px;
+
+    font-weight: 650;
+
+    text-transform: uppercase;
+
+    letter-spacing: 0.7px;
+}
+
+.kpi-value {
+    color: var(--navy);
+
+    font-size: clamp(20px, 2.1vw, 32px);
+
+    font-weight: 750;
+
+    line-height: 1.25;
+
+    margin-top: 8px;
+
+    overflow-wrap: anywhere;
+}
+
+.kpi-detail {
+    font-size: 12px;
+
+    color: var(--muted);
+
+    margin-top: 8px;
+}
+
+
+/* =========================================
+   RESEARCH NAVIGATION TABS
+========================================= */
+
+.research-tabs {
+    background: white;
+
+    border: 1px solid var(--border);
+
+    border-radius: 10px;
+
+    overflow: hidden;
+
+    box-shadow: var(--shadow);
+}
+
+.research-tab {
+    background-color: white !important;
+
+    color: var(--muted) !important;
+
+    font-size: 13px !important;
+
+    font-weight: 650 !important;
+
+    padding: 17px 10px !important;
+
+    border: none !important;
+
+    border-bottom: 3px solid transparent !important;
+}
+
+.research-tab:hover {
+    background-color: #EAF2F8 !important;
+
+    color: var(--navy) !important;
+}
+
+.research-tab-selected {
+    background-color: var(--navy) !important;
+
+    color: white !important;
+
+    border-bottom: 3px solid var(--blue) !important;
+}
+
+
+/* =========================================
+   RESEARCH SECTION HEADINGS
+========================================= */
+
+.tab-content {
+    padding-top: 25px;
+}
+
+.section-heading {
+    margin-bottom: 22px;
+
+    padding: 10px 2px 5px;
+}
+
+.section-eyebrow {
+    color: var(--blue);
+
+    font-size: 11px;
+
+    font-weight: 750;
+
+    letter-spacing: 1.8px;
+
+    margin-bottom: 8px;
+}
+
+.section-heading h2 {
+    font-size: clamp(23px, 2.6vw, 32px);
+
+    letter-spacing: -0.6px;
+
+    margin-bottom: 10px;
+}
+
+.research-question {
+    color: var(--muted);
+
+    font-size: 15px;
+
+    max-width: 1100px;
+}
+
+
+/* =========================================
+   FILTER CONTROLS
+========================================= */
+
+.filter-panel {
+    background: white;
+
+    border: 1px solid var(--border);
+
+    border-radius: var(--radius);
+
+    padding: 20px;
+
+    margin-bottom: 22px;
+
+    box-shadow: var(--shadow);
+}
+
+.filter-grid {
+    display: grid;
+
+    grid-template-columns: repeat(
+        auto-fit,
+        minmax(220px, 1fr)
+    );
+
+    gap: 18px;
+}
+
+.filter-field {
+    min-width: 0;
+}
+
+.filter-panel > .filter-field {
+    margin-bottom: 8px;
+}
+
+.filter-label {
+    display: block;
+
+    font-size: 13px;
+
+    font-weight: 650;
+
+    color: var(--navy);
+
+    margin-bottom: 8px;
+}
+
+.year-slider {
+    padding: 6px 6px 28px;
+}
+
+
+/* =========================================
+   CHART CONTAINERS
+========================================= */
+
+.chart-grid {
+    display: grid;
+
+    grid-template-columns: repeat(
+        2,
+        minmax(0, 1fr)
+    );
+
+    gap: 20px;
+
+    align-items: stretch;
+
+    margin-bottom: 22px;
+}
+
+.chart-card {
+    background: white;
+
+    border: 1px solid var(--border);
+
+    border-radius: var(--radius);
+
+    padding: 17px 15px 12px;
+
+    margin-bottom: 22px;
+
+    box-shadow: var(--shadow);
+
+    min-width: 0;
+}
+
+.chart-grid > .chart-card {
+    margin-bottom: 0;
+}
+
+.chart-number {
+    color: var(--blue);
+
+    font-size: 10px;
+
+    font-weight: 750;
+
+    letter-spacing: 1.5px;
+
+    margin-left: 5px;
+}
+
+.chart-description {
+    font-size: 13px;
+
+    color: var(--muted);
+
+    margin: 7px 5px 0;
+}
+
+.chart-insight {
+    padding: 14px 17px;
+
+    background: #F5F8FB;
+
+    border-left: 3px solid var(--blue);
+
+    border-radius: 5px;
+
+    font-size: 13px;
+
+    margin: 8px 5px;
+}
+
+.chart-insight:empty {
+    display: none;
+}
+
+.dash-graph {
+    min-width: 0;
+
+    width: 100%;
+}
+
+
+/* =========================================
+   TABLES AND CONTENT CARDS
+========================================= */
+
+.content-card {
+    background: white;
+
+    border: 1px solid var(--border);
+
+    border-radius: var(--radius);
+
+    padding: 23px;
+
+    box-shadow: var(--shadow);
+
+    margin-bottom: 22px;
+
+    min-width: 0;
+}
+
+.content-card h4 {
+    margin-bottom: 12px;
+
+    font-size: 20px;
+}
+
+.chart-grid > .content-card {
+    margin-bottom: 0;
+}
+
+.research-list {
+    padding-left: 22px;
+}
+
+.research-list li {
+    margin-bottom: 9px;
+}
+
+.dash-table-container {
+    width: 100%;
+
+    overflow-x: auto;
+}
+
+
+/* =========================================
+   RESEARCH FINDINGS
+========================================= */
+
+.findings-section {
+    border: 1px solid var(--border);
+
+    border-radius: 8px;
+
+    background: white;
+
+    padding: 15px 18px;
+
+    margin-bottom: 14px;
+}
+
+.findings-section summary {
+    cursor: pointer;
+
+    color: var(--navy);
+
+    font-size: 14px;
+
+    font-weight: 650;
+}
+
+.research-text {
+    white-space: pre-wrap;
+
+    overflow-wrap: anywhere;
+
+    font-family: inherit;
+
+    font-size: 13px;
+
+    line-height: 1.8;
+
+    color: var(--text);
+
+    margin: 15px 0 0;
+
+    padding: 15px;
+
+    background: #F8FAFC;
+
+    border-radius: 8px;
+}
+
+.method-note {
+    background: #EAF1F7;
+
+    border-left: 4px solid var(--navy);
+
+    border-radius: 6px;
+
+    padding: 18px;
+
+    font-size: 13px;
+
+    color: var(--text);
+
+    margin: 20px 0;
+}
+
+
+/* =========================================
+   PREDICTION INTERFACE
+========================================= */
+
+.predictor-section {
+    border-top: 4px solid var(--blue);
+}
+
+.predictor-section .card {
+    border-color: var(--border);
+
+    border-radius: 10px;
+}
+
+.btn-primary {
+    background-color: var(--blue);
+
+    border-color: var(--blue);
+
+    font-weight: 600;
+}
+
+.btn-primary:hover {
+    background-color: var(--navy);
+
+    border-color: var(--navy);
+}
+
+.form-control {
+    min-height: 42px;
+
+    border-color: var(--border);
+}
+
+
+/* =========================================
+   FOOTER
+========================================= */
+
+.dashboard-footer {
+    background: var(--navy);
+
+    color: #DCE8F2;
+
+    text-align: center;
+
+    padding: 30px 20px;
+}
+
+.dashboard-footer h5 {
+    color: white;
+
+    font-weight: 700;
+}
+
+.dashboard-footer p {
+    font-size: 13px;
+
+    margin-bottom: 8px;
+}
+
+.dashboard-footer small {
+    color: #B8CBDD;
+}
+
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 1200px) {
+
+    .kpi-grid {
+        grid-template-columns: repeat(
+            2,
+            minmax(0, 1fr)
+        );
+    }
+
+    .chart-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+
+    .hero {
+        padding: 30px 20px;
+    }
+
+    .dashboard-main {
+        padding: 20px 14px 30px;
+    }
+
+    .filter-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .kpi-grid {
+        gap: 12px;
+    }
+
+    .kpi-card {
+        padding: 15px;
+    }
+
+    .content-card {
+        padding: 15px;
+    }
+
+    .chart-card {
+        padding: 12px 5px;
+    }
+
+    .research-tab {
+        padding: 12px !important;
+    }
+
+    .hero-tags {
+        gap: 7px;
+    }
+
+    .hero-tags span {
+        font-size: 11px;
+    }
+}
+
+@media (max-width: 420px) {
+
+    .kpi-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .hero-title {
+        font-size: 30px;
+    }
+
+    .hero-eyebrow {
+        letter-spacing: 1.2px;
+    }
+}
+
+
+/* =========================================
+   PRINT FRIENDLY DESIGN
+========================================= */
+
+@media print {
+
+    body {
+        background: white;
+    }
+
+    .hero {
+        background: white !important;
+
+        color: var(--navy);
+    }
+
+    .hero-title,
+    .hero-subtitle,
+    .hero-description,
+    .hero-eyebrow,
+    .hero-tags span {
+        color: var(--navy);
+    }
+
+    .research-tabs,
+    .filter-panel {
+        display: none !important;
+    }
+
+    .chart-card,
+    .content-card,
+    .kpi-card {
+        box-shadow: none;
+
+        break-inside: avoid;
+    }
+}
+
+/* =========================================
+   DYNAMIC RESEARCH INSIGHTS
+========================================= */
+
+.chart-insight {
+    background: #F5F8FB;
+    border-left: 4px solid #0072B2;
+    border-radius: 6px;
+    padding: 18px;
+    margin: 12px 5px;
+}
+
+.insight-heading {
+    color: #0072B2;
+    font-size: 11px;
+    font-weight: 750;
+    letter-spacing: 1.5px;
+    margin-bottom: 8px;
+}
+
+.insight-text {
+    color: #26384A;
+    font-size: 14px;
+    line-height: 1.75;
+    margin: 0;
+}
+
+
+/* =========================================
+   RESEARCH RECOMMENDATIONS
+========================================= */
+
+.recommendation-card {
+    background: #F8FAFC;
+    border: 1px solid #DCE4EC;
+    border-left: 4px solid #17324D;
+    border-radius: 8px;
+    padding: 20px;
+    margin-top: 16px;
+}
+
+.recommendation-card h5 {
+    color: #17324D;
+    font-size: 17px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.recommendation-card p {
+    color: #26384A;
+    font-size: 14px;
+    line-height: 1.75;
+    margin-bottom: 10px;
+}
+
+.recommendation-card p:last-child {
+    margin-bottom: 0;
+}
+
+@media (max-width: 768px) {
+
+    .chart-insight {
+        padding: 13px;
+    }
+
+    .insight-text {
+        font-size: 13px;
+    }
+
+    .recommendation-card {
+        padding: 15px;
+    }
+}

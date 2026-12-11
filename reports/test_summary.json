@@ -1,0 +1,15 @@
+{
+    "project": "The American Wage Landscape",
+    "tested_at_utc": "2026-12-08T07:51:19.802754+00:00",
+    "total_tests": 34,
+    "passed": 34,
+    "failed": 0,
+    "warnings": [
+        "Information: county employment coverage is 87.22%. Report this coverage limitation.",
+        "Finance: county employment coverage is 87.92%. Report this coverage limitation.",
+        "Mining: county employment coverage is 81.91%. Report this coverage limitation.",
+        "cpi: 1 missing monthly observations.",
+        "unemployed: 1 missing monthly observations."
+    ],
+    "callback_requests_tested": 38
+}

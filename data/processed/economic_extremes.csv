@@ -1,0 +1,6 @@
+measurement,variable,date,value
+Highest inflation,inflation_yoy,2022-06-01,8.979361103105798
+Highest nominal wage growth,nominal_wage_growth_yoy,2020-04-01,8.096437567470316
+Highest real wage growth,real_wage_growth_yoy,2020-04-01,7.759100618899795
+Highest labor-market tightness,labor_market_tightness,2022-03-01,2.0389524283109566
+Lowest real wage growth,real_wage_growth_yoy,2021-04-01,-3.3936153122598567

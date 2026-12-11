@@ -1,0 +1,5 @@
+model,outcome,observations,r_squared,adjusted_r_squared,hac_lags,rmse_in_sample
+real_growth_primary,real_wage_growth_yoy,129,0.790943486210357,0.7876251288486167,12,0.7987757055282446
+real_growth_extended,real_wage_growth_yoy,129,0.8585083958896078,0.8527567046656082,12,0.6571406465139306
+nominal_growth,nominal_wage_growth_yoy,130,0.7277937777092942,0.7235070655472359,12,0.6030923293312956
+inflation_growth,inflation_yoy,129,0.9719338460308431,0.9714883515233962,12,0.3646802687881446

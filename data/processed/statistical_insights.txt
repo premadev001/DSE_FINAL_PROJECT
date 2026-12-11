@@ -1,0 +1,48 @@
+THE AMERICAN WAGE LANDSCAPE
+STATISTICAL RESEARCH FINDINGS
+
+RQ1: INDUSTRY AND GEOGRAPHIC WAGES
+Matched counties: 840
+Friedman permutation p-value: 0.00020
+Kendall's W: 0.1181
+Evidence of industry wage differences.
+
+Metropolitan wage comparisons:
+Information: adjusted p = 9.579e-95; rank-biserial = +0.503; statistically significant.
+Finance: adjusted p = 5.16e-101; rank-biserial = +0.491; statistically significant.
+Mining: adjusted p = 3.581e-13; rank-biserial = +0.260; statistically significant.
+Manufacturing: adjusted p = 2.07e-92; rank-biserial = +0.459; statistically significant.
+
+RQ2: WEIGHTED WAGES
+See research_insights.txt and wage_decomposition.csv for the complete weighted wage and concentration findings.
+
+RQ4: INFLATION AND PURCHASING POWER
+Pre-pandemic: average real hourly wage growth = +1.17%; negative growth in 3 of 60 observed months.
+Pandemic disruption: average real hourly wage growth = +3.57%; negative growth in 0 of 12 observed months.
+Recovery and inflation surge: average real hourly wage growth = -1.39%; negative growth in 21 of 24 observed months.
+Post-surge adjustment: average real hourly wage growth = +0.86%; negative growth in 4 of 35 observed months.
+
+2015-2025 nominal hourly earnings change: +49.64%.
+2015-2025 consumer price change: +38.89%.
+2015-2025 real hourly earnings change: +7.74%.
+2015-2025 real weekly earnings change: +6.80%.
+
+RQ5: LABOR-MARKET CONDITIONS
+Pearson tightness-real growth correlation: -0.794.
+Spearman tightness-real growth correlation: -0.691.
+real_growth_primary: tightness has a negative association, coefficient = -0.138 percentage points per standard deviation; 95% CI [-0.326, +0.049]; p = 0.1476; not statistically significant; R-squared = 0.791.
+real_growth_extended: tightness has a negative association, coefficient = -0.058 percentage points per standard deviation; 95% CI [-0.281, +0.166]; p = 0.6142; not statistically significant; R-squared = 0.859.
+nominal_growth: tightness has a positive association, coefficient = +0.137 percentage points per standard deviation; 95% CI [+0.032, +0.242]; p = 0.01075; statistically significant; R-squared = 0.728.
+inflation_growth: tightness has a negative association, coefficient = -0.164 percentage points per standard deviation; 95% CI [-0.304, -0.025]; p = 0.02076; statistically significant; R-squared = 0.972.
+
+MODEL DIAGNOSTICS
+Predictor-model combinations with VIF > 5: 0.
+
+RESEARCH LIMITATIONS
+Statistical associations do not establish causation.
+Monthly economic data may have missing observations.
+Average earnings may reflect changes in workforce composition, not only individual wage increases.
+Matched industry tests exclude counties without disclosed wages for all four industries.
+Geographic dependence can affect county-level hypothesis tests.
+Regression coefficients are associations conditional on the included predictors.
+Alternative regression models are exploratory.

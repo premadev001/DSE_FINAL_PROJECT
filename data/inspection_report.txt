@@ -1,0 +1,318 @@
+
+=================================================================
+THE AMERICAN WAGE LANDSCAPE - DATA AUDIT
+=================================================================
+
+=================================================================
+DATASET 1: QCEW 2024
+=================================================================
+CSV file: 2024.annual.singlefile.csv
+Uncompressed file size: 496.22 MB
+
+Number of columns:
+38
+
+Column names:
+area_fips
+own_code
+industry_code
+agglvl_code
+size_code
+year
+qtr
+disclosure_code
+annual_avg_estabs
+annual_avg_emplvl
+total_annual_wages
+taxable_annual_wages
+annual_contributions
+annual_avg_wkly_wage
+avg_annual_pay
+lq_disclosure_code
+lq_annual_avg_estabs
+lq_annual_avg_emplvl
+lq_total_annual_wages
+lq_taxable_annual_wages
+lq_annual_contributions
+lq_annual_avg_wkly_wage
+lq_avg_annual_pay
+oty_disclosure_code
+oty_annual_avg_estabs_chg
+oty_annual_avg_estabs_pct_chg
+oty_annual_avg_emplvl_chg
+oty_annual_avg_emplvl_pct_chg
+oty_total_annual_wages_chg
+oty_total_annual_wages_pct_chg
+oty_taxable_annual_wages_chg
+oty_taxable_annual_wages_pct_chg
+oty_annual_contributions_chg
+oty_annual_contributions_pct_chg
+oty_annual_avg_wkly_wage_chg
+oty_annual_avg_wkly_wage_pct_chg
+oty_avg_annual_pay_chg
+oty_avg_annual_pay_pct_chg
+
+First five records:
+area_fips own_code industry_code agglvl_code  year qtr disclosure_code  annual_avg_estabs  annual_avg_emplvl  total_annual_wages  annual_avg_wkly_wage  avg_annual_pay
+    01000        0            10          50  2024   A             NaN             160887            2105674        130644817070                  1193           62044
+    01000        1            10          51  2024   A             NaN               1269              58132          5856068155                  1937          100738
+    01000        1           101          52  2024   A             NaN                  1                  1               58103                  1490           77471
+    01000        1          1013          53  2024   A             NaN                  1                  1               58103                  1490           77471
+    01000        1           102          52  2024   A             NaN               1268              58131          5856010052                  1937          100738
+
+Missing values in first 10,000 records:
+area_fips                              0
+own_code                               0
+industry_code                          0
+agglvl_code                            0
+size_code                              0
+year                                   0
+qtr                                    0
+disclosure_code                     4819
+annual_avg_estabs                      0
+annual_avg_emplvl                      0
+total_annual_wages                     0
+taxable_annual_wages                   0
+annual_contributions                   0
+annual_avg_wkly_wage                   0
+avg_annual_pay                         0
+lq_disclosure_code                  4774
+lq_annual_avg_estabs                   0
+lq_annual_avg_emplvl                   0
+lq_total_annual_wages                  0
+lq_taxable_annual_wages                0
+lq_annual_contributions                0
+lq_annual_avg_wkly_wage                0
+lq_avg_annual_pay                      0
+oty_disclosure_code                 4717
+oty_annual_avg_estabs_chg              0
+oty_annual_avg_estabs_pct_chg          0
+oty_annual_avg_emplvl_chg              0
+oty_annual_avg_emplvl_pct_chg          0
+oty_total_annual_wages_chg             0
+oty_total_annual_wages_pct_chg         0
+oty_taxable_annual_wages_chg           0
+oty_taxable_annual_wages_pct_chg       0
+oty_annual_contributions_chg           0
+oty_annual_contributions_pct_chg       0
+oty_annual_avg_wkly_wage_chg           0
+oty_annual_avg_wkly_wage_pct_chg       0
+oty_avg_annual_pay_chg                 0
+oty_avg_annual_pay_pct_chg             0
+dtype: int64
+
+Ownership codes in sample:
+own_code
+5    8067
+3     818
+2     582
+1     523
+0       9
+8       1
+Name: count, dtype: int64
+
+Data types:
+area_fips                               str
+own_code                                str
+industry_code                           str
+agglvl_code                             str
+size_code                             int64
+year                                  int64
+qtr                                     str
+disclosure_code                         str
+annual_avg_estabs                     int64
+annual_avg_emplvl                     int64
+total_annual_wages                    int64
+taxable_annual_wages                  int64
+annual_contributions                  int64
+annual_avg_wkly_wage                  int64
+avg_annual_pay                        int64
+lq_disclosure_code                      str
+lq_annual_avg_estabs                float64
+lq_annual_avg_emplvl                float64
+lq_total_annual_wages               float64
+lq_taxable_annual_wages             float64
+lq_annual_contributions             float64
+lq_annual_avg_wkly_wage             float64
+lq_avg_annual_pay                   float64
+oty_disclosure_code                     str
+oty_annual_avg_estabs_chg             int64
+oty_annual_avg_estabs_pct_chg       float64
+oty_annual_avg_emplvl_chg             int64
+oty_annual_avg_emplvl_pct_chg       float64
+oty_total_annual_wages_chg            int64
+oty_total_annual_wages_pct_chg      float64
+oty_taxable_annual_wages_chg          int64
+oty_taxable_annual_wages_pct_chg    float64
+oty_annual_contributions_chg          int64
+oty_annual_contributions_pct_chg    float64
+oty_annual_avg_wkly_wage_chg          int64
+oty_annual_avg_wkly_wage_pct_chg    float64
+oty_avg_annual_pay_chg                int64
+oty_avg_annual_pay_pct_chg          float64
+dtype: object
+
+QCEW required columns verified.
+
+=================================================================
+DATASET 2: BLS MONTHLY TIME SERIES
+=================================================================
+
+Dataset shape:
+(144, 10)
+
+Column names:
+['date', 'hourly_earnings', 'weekly_hours', 'cpi', 'unemployed', 'unemployment_rate', 'job_openings', 'hires_rate', 'quits_rate', 'layoffs_rate']
+
+First five records:
+      date  hourly_earnings  weekly_hours     cpi  unemployed  unemployment_rate  job_openings  hires_rate  quits_rate  layoffs_rate
+2014-01-01            24.22          34.4 235.288     10202.0                6.6        4127.0         3.4         1.7           1.3
+2014-02-01            24.33          34.3 235.547     10349.0                6.7        4373.0         3.4         1.8           1.3
+2014-03-01            24.31          34.5 236.028     10380.0                6.7        4388.0         3.5         1.8           1.2
+2014-04-01            24.34          34.5 236.468      9702.0                6.2        4566.0         3.5         1.8           1.3
+2014-05-01            24.40          34.5 236.918      9859.0                6.3        4747.0         3.5         1.8           1.2
+
+Last five records:
+      date  hourly_earnings  weekly_hours     cpi  unemployed  unemployment_rate  job_openings  hires_rate  quits_rate  layoffs_rate
+2025-08-01            36.62          34.2 323.291      7380.0                4.3        6919.0         3.2         2.0           1.2
+2025-09-01            36.70          34.2 324.245      7605.0                4.4        7169.0         3.3         1.9           1.1
+2025-10-01            36.85          34.2     NaN         NaN                NaN        7170.0         3.3         1.9           1.2
+2025-11-01            37.00          34.3 325.063      7781.0                4.5        6846.0         3.2         2.0           1.0
+2025-12-01            37.02          34.2 326.031      7503.0                4.4        6550.0         3.3         2.0           1.1
+
+Date range:
+Start: 2014-01-01 00:00:00
+End: 2025-12-01 00:00:00
+
+Missing values:
+date                 0
+hourly_earnings      0
+weekly_hours         0
+cpi                  1
+unemployed           1
+unemployment_rate    1
+job_openings         0
+hires_rate           0
+quits_rate           0
+layoffs_rate         0
+dtype: int64
+
+Dates with missing observations:
+      date  hourly_earnings  weekly_hours  cpi  unemployed  unemployment_rate  job_openings  hires_rate  quits_rate  layoffs_rate
+2025-10-01            36.85          34.2  NaN         NaN                NaN        7170.0         3.3         1.9           1.2
+
+Duplicate dates:
+0
+
+Descriptive statistics:
+                      date  hourly_earnings  ...  quits_rate  layoffs_rate
+count                  144           144.00  ...      144.00        144.00
+mean   2019-12-16 11:00:00            29.50  ...        2.22          1.25
+min    2014-01-01 00:00:00            24.22  ...        1.50          0.90
+25%    2016-12-24 06:00:00            25.98  ...        2.00          1.10
+50%    2019-12-16 12:00:00            28.40  ...        2.20          1.20
+75%    2022-12-08 18:00:00            32.96  ...        2.30          1.20
+max    2025-12-01 00:00:00            37.02  ...        3.00          8.60
+std                    NaN             3.95  ...        0.30          0.80
+
+[8 rows x 10 columns]
+
+Monthly observations by year:
+date
+2014    12
+2015    12
+2016    12
+2017    12
+2018    12
+2019    12
+2020    12
+2021    12
+2022    12
+2023    12
+2024    12
+2025    12
+Name: count, dtype: int64
+
+=================================================================
+DATASET 3: USDA RUCC 2023
+=================================================================
+
+Dataset shape:
+(9703, 5)
+
+Column names:
+['FIPS', 'State', 'County_Name', 'Attribute', 'Value']
+
+First ten records:
+ FIPS State    County_Name       Attribute                                                                    Value
+01001    AL Autauga County Population_2020                                                                    58805
+01001    AL Autauga County       RUCC_2023                                                                        2
+01001    AL Autauga County     Description       Metro - Counties in metro areas of 250,000 to 1 million population
+01003    AL Baldwin County Population_2020                                                                   231767
+01003    AL Baldwin County       RUCC_2023                                                                        3
+01003    AL Baldwin County     Description         Metro - Counties in metro areas of fewer than 250,000 population
+01005    AL Barbour County Population_2020                                                                    25223
+01005    AL Barbour County       RUCC_2023                                                                        6
+01005    AL Barbour County     Description Nonmetro - Urban population of 5,000 to 20,000, adjacent to a metro area
+01007    AL    Bibb County Population_2020                                                                    22293
+
+Missing values:
+FIPS           0
+State          0
+County_Name    0
+Attribute      0
+Value          0
+dtype: int64
+
+Unique geographic identifiers:
+3235
+
+Available RUCC attributes:
+Attribute
+Population_2020    3235
+Description        3235
+RUCC_2023          3233
+Name: count, dtype: int64
+
+RUCC 2023 code distribution:
+Value
+1    483
+2    398
+3    371
+4    204
+5     81
+6    385
+7    248
+8    468
+9    595
+Name: count, dtype: int64
+
+=================================================================
+DATASET 4: COUNTY GEOJSON
+=================================================================
+
+GeoJSON type:
+FeatureCollection
+
+Number of geographic features:
+3235
+
+First five geographic identifiers:
+01069 Houston
+01023 Choctaw
+01113 Russell
+10005 Sussex
+01071 Jackson
+
+Unique geographic identifiers:
+3235
+
+Duplicate geographic identifiers:
+0
+
+File size:
+23.76 MB
+
+=================================================================
+DATA INSPECTION COMPLETED
+=================================================================

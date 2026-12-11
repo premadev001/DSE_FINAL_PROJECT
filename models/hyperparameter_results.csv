@@ -1,0 +1,34 @@
+model,feature_set,parameters,cv_mae,cv_mae_std,best_in_feature_set
+Gradient Boosting,Full,"{""model__learning_rate"": 0.1, ""model__max_depth"": 3, ""model__n_estimators"": 200}",257.5137444566051,16.783364105563376,True
+Gradient Boosting,Full,"{""model__learning_rate"": 0.1, ""model__max_depth"": 3, ""model__n_estimators"": 100}",261.64626716533104,17.175212641289246,False
+Gradient Boosting,Full,"{""model__learning_rate"": 0.05, ""model__max_depth"": 3, ""model__n_estimators"": 200}",261.9740669303317,17.23499734757754,False
+Gradient Boosting,Full,"{""model__learning_rate"": 0.1, ""model__max_depth"": 2, ""model__n_estimators"": 200}",262.6058308734685,16.69127656459192,False
+Gradient Boosting,Full,"{""model__learning_rate"": 0.05, ""model__max_depth"": 2, ""model__n_estimators"": 200}",267.61841878554736,17.681261315224788,False
+Gradient Boosting,Full,"{""model__learning_rate"": 0.05, ""model__max_depth"": 3, ""model__n_estimators"": 100}",267.7650216713808,18.01737086080709,False
+Gradient Boosting,Full,"{""model__learning_rate"": 0.1, ""model__max_depth"": 2, ""model__n_estimators"": 100}",268.02755120276004,17.65931021136733,False
+Random Forest,Full,"{""model__max_depth"": 12, ""model__max_features"": 0.8, ""model__min_samples_leaf"": 2}",273.1769659786592,12.172783828780133,True
+Gradient Boosting,Full,"{""model__learning_rate"": 0.05, ""model__max_depth"": 2, ""model__n_estimators"": 100}",274.13388073575857,18.619823889474713,False
+Random Forest,Full,"{""model__max_depth"": 12, ""model__max_features"": 0.8, ""model__min_samples_leaf"": 8}",276.3235409298114,11.263828338607981,False
+Random Forest,Full,"{""model__max_depth"": null, ""model__max_features"": 0.8, ""model__min_samples_leaf"": 2}",276.5055625389366,12.248945981444535,False
+Random Forest,Full,"{""model__max_depth"": null, ""model__max_features"": 0.8, ""model__min_samples_leaf"": 8}",277.48622853363224,11.421889846132236,False
+Ridge Regression,Full,"{""model__alpha"": 1.0}",284.3950639005384,13.65999537110965,True
+Ridge Regression,Full,"{""model__alpha"": 0.1}",284.9991713324313,13.358338275804048,False
+Ridge Regression,Full,"{""model__alpha"": 10.0}",285.3690975967738,14.035368728603792,False
+Ridge Regression,Full,"{""model__alpha"": 100.0}",286.6812796664074,14.551232884034134,False
+Gradient Boosting,Core,"{""model__learning_rate"": 0.1, ""model__max_depth"": 3, ""model__n_estimators"": 200}",304.57519141211054,25.033050536955262,True
+Gradient Boosting,Core,"{""model__learning_rate"": 0.1, ""model__max_depth"": 2, ""model__n_estimators"": 200}",307.5828066243754,25.048087321214748,False
+Gradient Boosting,Core,"{""model__learning_rate"": 0.1, ""model__max_depth"": 3, ""model__n_estimators"": 100}",307.7400868360677,25.5859355775531,False
+Gradient Boosting,Core,"{""model__learning_rate"": 0.05, ""model__max_depth"": 3, ""model__n_estimators"": 200}",307.74715464020267,25.53706231799072,False
+Gradient Boosting,Core,"{""model__learning_rate"": 0.1, ""model__max_depth"": 2, ""model__n_estimators"": 100}",311.2779566040168,25.59143969224495,False
+Gradient Boosting,Core,"{""model__learning_rate"": 0.05, ""model__max_depth"": 2, ""model__n_estimators"": 200}",311.7109841196975,25.8028326078241,False
+Gradient Boosting,Core,"{""model__learning_rate"": 0.05, ""model__max_depth"": 3, ""model__n_estimators"": 100}",312.27790275737,25.842499547416132,False
+Random Forest,Core,"{""model__max_depth"": null, ""model__max_features"": 0.8, ""model__min_samples_leaf"": 2}",314.41646240798,22.27994168805131,True
+Random Forest,Core,"{""model__max_depth"": null, ""model__max_features"": 0.8, ""model__min_samples_leaf"": 8}",314.81720965601755,22.29412492837632,False
+Random Forest,Core,"{""model__max_depth"": 12, ""model__max_features"": 0.8, ""model__min_samples_leaf"": 2}",315.4713645037396,24.45168015421515,False
+Gradient Boosting,Core,"{""model__learning_rate"": 0.05, ""model__max_depth"": 2, ""model__n_estimators"": 100}",316.6577514703442,25.647542429839383,False
+Random Forest,Core,"{""model__max_depth"": 12, ""model__max_features"": 0.8, ""model__min_samples_leaf"": 8}",316.7540625508795,24.626079906099562,False
+Ridge Regression,Core,"{""model__alpha"": 10.0}",323.29427287121746,22.920724115391177,True
+Ridge Regression,Core,"{""model__alpha"": 100.0}",323.3650820351801,23.92699000096445,False
+Ridge Regression,Core,"{""model__alpha"": 1.0}",324.4282544637032,22.708968225694075,False
+Ridge Regression,Core,"{""model__alpha"": 0.1}",324.61878721327145,22.689852524351494,False
+Median Baseline,Core,{},360.95561959654174,23.359004605410796,True

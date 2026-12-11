@@ -1,0 +1,158 @@
+
+=================================================================
+THE AMERICAN WAGE LANDSCAPE - DATA PREPARATION
+=================================================================
+
+=================================================================
+STEP 1: LOADING QCEW DATA
+=================================================================
+Reading: 2024.annual.singlefile.csv
+Processed 2,000,000 records
+qcew_original_records: 3,664,909
+qcew_industry_ownership_filtered_records: 13,992
+county_records_before_cleaning: 11,758
+national_records_before_cleaning: 4
+
+=================================================================
+STEP 2: CLEANING COUNTY RECORDS
+=================================================================
+county_exact_duplicates_removed: 0
+county_suppressed_records: 3,129
+county_invalid_wage_employment_records: 0
+county_invalid_establishment_records: 0
+county_cleaned_records: 8,629
+
+=================================================================
+STEP 3: PREPARING USDA RUCC
+=================================================================
+RUCC columns: ['fips', 'state', 'county_name', 'attribute', 'value']
+rucc_original_records: 9,703
+rucc_exact_duplicates_removed: 0
+rucc_cleaned_records: 3,233
+
+RUCC classification distribution:
+metro_status
+Nonmetropolitan    1981
+Metropolitan       1252
+Name: count, dtype: int64
+
+=================================================================
+STEP 4: PREPARING COUNTY GEOGRAPHY
+=================================================================
+geography_exact_duplicates_removed: 0
+geographic_boundary_records: 3,235
+
+=================================================================
+STEP 5: MERGING COUNTY AND RUCC DATA
+=================================================================
+county_records_without_rucc: 0
+county_records_without_map: 0
+
+Saved: geography_unmatched.csv
+Shape: (0, 5)
+
+Metropolitan status:
+metro_status
+Nonmetropolitan    4827
+Metropolitan       3802
+Name: count, dtype: int64
+
+=================================================================
+STEP 6: COUNTY FEATURE ENGINEERING
+=================================================================
+model_ready_records: 8,629
+
+=================================================================
+STEP 7: WAGE OUTLIER INVESTIGATION
+=================================================================
+county_wage_outliers: 444
+
+Outlier counts by industry:
+industry
+Finance          160
+Information      129
+Manufacturing    111
+Mining            44
+Name: wage_outlier, dtype: int64
+
+Saved: wage_outliers.csv
+Shape: (444, 28)
+
+Saved: county.csv
+Shape: (8629, 28)
+
+Saved: model_data.csv
+Shape: (8629, 28)
+
+=================================================================
+STEP 8: OFFICIAL NATIONAL BENCHMARKS
+=================================================================
+
+=================================================================
+STEP 2: CLEANING NATIONAL RECORDS
+=================================================================
+national_exact_duplicates_removed: 0
+national_suppressed_records: 0
+national_invalid_wage_employment_records: 0
+national_invalid_establishment_records: 0
+national_cleaned_records: 4
+
+Saved: national.csv
+Shape: (4, 14)
+
+Official BLS national wages:
+     industry  annual_avg_emplvl  annual_avg_wkly_wage
+      Finance            6290311                  2751
+  Information            2904986                  3355
+Manufacturing           12733350                  1643
+       Mining             586238                  2498
+
+=================================================================
+STEP 9: CLEANING MONTHLY BLS DATA
+=================================================================
+monthly_original_records: 144
+monthly_invalid_dates: 0
+monthly_exact_duplicates_removed: 0
+
+Missing monthly observations:
+hourly_earnings      0
+weekly_hours         0
+cpi                  1
+unemployed           1
+unemployment_rate    1
+job_openings         0
+hires_rate           0
+quits_rate           0
+layoffs_rate         0
+dtype: int64
+
+=================================================================
+STEP 10: ECONOMIC FEATURE ENGINEERING
+=================================================================
+monthly_final_records: 132
+
+Saved: monthly.csv
+Shape: (132, 26)
+
+Economic period distribution:
+economic_period
+Pre-pandemic                    60
+Post-surge adjustment           36
+Recovery and inflation surge    24
+Pandemic disruption             12
+Name: count, dtype: int64
+
+=================================================================
+STEP 11: SAVING DATA QUALITY REPORT
+=================================================================
+Audit saved: /home/devprema007/american-wage-landscape/data/processed/audit.json
+
+=================================================================
+DATA PREPARATION COMPLETED
+=================================================================
+County dataset: (8629, 28)
+Model-ready dataset: (8629, 28)
+National dataset: (4, 14)
+Monthly dataset: (132, 26)
+
+All processed files saved in: /home/devprema007/american-wage-landscape/data/processed

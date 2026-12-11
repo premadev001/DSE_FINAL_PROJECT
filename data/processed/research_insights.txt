@@ -1,0 +1,41 @@
+THE AMERICAN WAGE LANDSCAPE
+RQ1 AND RQ2: QUANTITATIVE FINDINGS
+
+1. Highest employment-weighted wage:
+Information has the highest observed employment-weighted weekly wage at $3,394.43.
+
+2. Highest county median wage:
+Mining has the highest unweighted county median weekly wage at $1,587.50.
+
+3. Largest weighted versus median gap:
+Information has the largest absolute percentage difference, with a signed gap of +174.19%.
+
+4. Highest geographic employment concentration:
+Mining has the highest observed HHI of 0.02625.
+Its largest ten counties account for 32.90% of observed industry employment.
+
+5. Lowest geographic employment concentration:
+Manufacturing has the lowest observed HHI of 0.00308.
+
+6. Largest metropolitan median wage gap:
+Information has a metro versus nonmetro median wage gap of +36.35%.
+
+7. Employment concentration by industry:
+Information: 148 counties account for 80% of observed employment.
+Finance: 235 counties account for 80% of observed employment.
+Mining: 186 counties account for 80% of observed employment.
+Manufacturing: 636 counties account for 80% of observed employment.
+
+8. Employment and wage association:
+Information: Spearman correlation = 0.480; direction = positive.
+Finance: Spearman correlation = 0.659; direction = positive.
+Mining: Spearman correlation = 0.466; direction = positive.
+Manufacturing: Spearman correlation = 0.578; direction = positive.
+
+9. Research limitations:
+Results describe disclosed county records.
+Suppressed records and unallocated geographic employment may reduce national coverage.
+County median wages are not individual worker median wages.
+A weighted-median gap reflects both employment weighting and differences between mean and median.
+Correlation does not establish causation.
+Metro wage gaps may also reflect occupation, working hours, local prices and workforce composition.

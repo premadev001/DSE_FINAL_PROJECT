@@ -1,0 +1,122 @@
+{
+    "project_name": "The American Wage Landscape",
+    "selected_model": "Gradient Boosting",
+    "feature_set": "Full",
+    "input_features": [
+        "industry",
+        "state_fips",
+        "metro_status",
+        "annual_avg_emplvl",
+        "annual_avg_estabs",
+        "workers_per_estab"
+    ],
+    "selected_features": [
+        "industry",
+        "state_fips",
+        "metro_status",
+        "annual_avg_emplvl",
+        "annual_avg_estabs",
+        "workers_per_estab"
+    ],
+    "target": "annual_avg_wkly_wage",
+    "target_unit": "Dollars per week",
+    "data_year": 2024,
+    "random_state": 42,
+    "sklearn_version": "1.9.1",
+    "best_parameters": {
+        "model__learning_rate": 0.1,
+        "model__max_depth": 3,
+        "model__n_estimators": 200
+    },
+    "training_rows": 6940,
+    "testing_rows": 1689,
+    "training_counties": 2367,
+    "testing_counties": 592,
+    "category_values": {
+        "industry": [
+            "Finance",
+            "Information",
+            "Manufacturing",
+            "Mining"
+        ],
+        "state_fips": [
+            "01",
+            "02",
+            "04",
+            "05",
+            "06",
+            "08",
+            "09",
+            "10",
+            "12",
+            "13",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "20",
+            "21",
+            "22",
+            "23",
+            "24",
+            "25",
+            "26",
+            "27",
+            "28",
+            "29",
+            "30",
+            "31",
+            "32",
+            "33",
+            "34",
+            "35",
+            "36",
+            "37",
+            "38",
+            "39",
+            "40",
+            "41",
+            "42",
+            "44",
+            "45",
+            "46",
+            "47",
+            "48",
+            "49",
+            "50",
+            "51",
+            "53",
+            "54",
+            "55",
+            "56"
+        ],
+        "metro_status": [
+            "Metropolitan",
+            "Nonmetropolitan"
+        ]
+    },
+    "numerical_ranges": {
+        "annual_avg_emplvl": {
+            "minimum": 3.0,
+            "maximum": 311242.0,
+            "median": 276.0,
+            "p01": 9.0,
+            "p99": 36961.72999999981
+        },
+        "annual_avg_estabs": {
+            "minimum": 3.0,
+            "maximum": 13388.0,
+            "median": 28.0,
+            "p01": 3.0,
+            "p99": 1750.2499999999918
+        },
+        "workers_per_estab": {
+            "minimum": 0.5,
+            "maximum": 420.1666666666667,
+            "median": 8.232230392156861,
+            "p01": 1.6666666666666667,
+            "p99": 104.38787499999991
+        }
+    }
+}

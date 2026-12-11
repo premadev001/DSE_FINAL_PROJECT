@@ -1,0 +1,13 @@
+pandas
+numpy
+plotly
+dash
+dash-bootstrap-components
+scikit-learn
+scipy
+statsmodels
+joblib
+requests
+openpyxl
+pyshp
+gunicorn

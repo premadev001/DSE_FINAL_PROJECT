@@ -1,0 +1,7 @@
+feature,feature_label,importance_mean,importance_std
+industry,Industry,90.76931135280611,3.469939526901765
+annual_avg_estabs,Establishments,65.73747097295339,1.967437559298577
+annual_avg_emplvl,Employment level,26.876480173852677,1.9906390580764932
+state_fips,Geographic location,17.6618008175896,1.5389013101031352
+workers_per_estab,Average workplace size,16.85685213577454,2.1506581102098026
+metro_status,Metropolitan status,9.463197765390271,1.1865501935625702

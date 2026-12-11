@@ -1,0 +1,64 @@
+======================================================================
+THE AMERICAN WAGE LANDSCAPE
+PHASE 11: APPLICATION TESTING
+======================================================================
+PASS | Required project files | 0.001s
+PASS | Website routes | 0.011s
+PASS | Dashboard structure and component IDs | 0.609s
+PASS | Tab navigation: geography | 0.009s
+PASS | Tab navigation: concentration | 0.010s
+PASS | Tab navigation: machine-learning | 0.024s
+PASS | Tab navigation: purchasing-power | 0.009s
+PASS | Tab navigation: labor-market | 0.010s
+PASS | Tab navigation: summary | 0.038s
+PASS | RQ1 national geography | 7.258s
+PASS | RQ1 Michigan manufacturing | 0.411s
+PASS | RQ2 information concentration | 0.450s
+PASS | RQ2 finance metropolitan | 0.344s
+PASS | RQ3 all test observations | 0.188s
+PASS | RQ3 manufacturing test observations | 0.159s
+PASS | RQ3 individual feature importance | 0.041s
+PASS | RQ3 grouped feature importance | 0.039s
+PASS | RQ4 full economic period | 0.179s
+PASS | RQ4 pandemic and recovery | 0.147s
+PASS | RQ5 Pearson correlations | 0.140s
+PASS | RQ5 Spearman correlations | 0.143s
+PASS | RQ5 extended regression | 0.051s
+PASS | RQ5 primary regression | 0.051s
+PASS | Empty filters and short date ranges | 0.121s
+PASS | Interactive wage prediction | 0.019s
+PASS | Automatic workplace size calculation | 0.002s
+PASS | Invalid prediction input | 0.005s
+PASS | Clearing outdated predictions | 0.005s
+PASS | Five research recommendations | 0.032s
+PASS | Weighted wage and HHI calculations | 0.018s
+PASS | Economic feature calculations | 0.004s
+PASS | Machine learning evaluation metrics | 0.005s
+PASS | Saved model and county split consistency | 0.018s
+WARNING | Information: county employment coverage is 87.22%. Report this coverage limitation.
+WARNING | Finance: county employment coverage is 87.92%. Report this coverage limitation.
+WARNING | Mining: county employment coverage is 81.91%. Report this coverage limitation.
+WARNING | cpi: 1 missing monthly observations.
+WARNING | unemployed: 1 missing monthly observations.
+PASS | Data quality review | 0.005s
+
+======================================================================
+FINAL APPLICATION TEST REPORT
+======================================================================
+Total tests: 34
+Passed: 34
+Failed: 0
+Warnings: 5
+
+Slowest callback requests:
+       callback  seconds  response_kb
+chart-01.figure    6.680     18417.56
+chart-04.figure    0.424       389.32
+chart-01.figure    0.367       518.63
+chart-04.figure    0.317       207.08
+chart-07.figure    0.178       156.15
+
+Reports saved in: /home/devprema007/american-wage-landscape/reports
+
+ALL AUTOMATED TESTS PASSED
+Complete manual browser testing before deployment.

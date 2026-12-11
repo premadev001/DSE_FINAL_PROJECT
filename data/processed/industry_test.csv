@@ -1,0 +1,2 @@
+test,matched_counties,industries,statistic,p_value,asymptotic_p_value,kendall_w,significant
+Friedman,840,4,297.64551083591243,0.0002,3.216178075431927e-64,0.11811329795075891,True

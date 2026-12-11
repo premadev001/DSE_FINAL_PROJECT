@@ -1,0 +1,5 @@
+area_fips,own_code,industry_code,agglvl_code,size_code,year,qtr,disclosure_code,annual_avg_estabs,annual_avg_emplvl,total_annual_wages,annual_avg_wkly_wage,avg_annual_pay,industry
+US000,5,52,14,0,2024,A,,581677.0,6290311,899979723385,2751,143074.0,Finance
+US000,5,51,14,0,2024,A,,294664.0,2904986,506769522547,3355,174448.0,Information
+US000,5,31-33,14,0,2024,A,,397198.0,12733350,1088206736853,1643,85461.0,Manufacturing
+US000,5,21,14,0,2024,A,,30738.0,586238,76162948509,2498,129918.0,Mining

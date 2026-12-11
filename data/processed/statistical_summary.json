@@ -1,0 +1,24 @@
+{
+    "rq1_industry_test": {
+        "matched_counties": 840,
+        "p_value": 0.0002,
+        "effect_size": 0.11811329795075891,
+        "significant": true
+    },
+    "rq1_significant_metro_industries": [
+        "Information",
+        "Finance",
+        "Mining",
+        "Manufacturing"
+    ],
+    "rq4_total_change": {
+        "start_date": "2015-01-01",
+        "end_date": "2025-12-01",
+        "nominal_hourly_change_pct": 49.63621665319322,
+        "cpi_change_pct": 38.88611995041469,
+        "real_hourly_change_pct": 7.740223937868329,
+        "real_weekly_change_pct": 6.803352425365139
+    },
+    "rq5_pearson_tightness_real": -0.7935347374220557,
+    "rq5_spearman_tightness_real": -0.6909464581220306
+}

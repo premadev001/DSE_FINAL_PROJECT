@@ -1,0 +1,12 @@
+model,variable,vif
+real_growth_primary,tightness_lag1,2.7115043109546266
+real_growth_primary,previous_growth,2.7115043109546266
+real_growth_extended,tightness_lag1,3.6469066798708916
+real_growth_extended,previous_growth,3.4033646288718455
+real_growth_extended,hires_lag1,1.797202238877347
+real_growth_extended,quits_lag1,4.847013233490456
+real_growth_extended,layoffs_lag1,1.174256487805328
+nominal_growth,tightness_lag1,1.2296355338470801
+nominal_growth,previous_growth,1.2296355338470797
+inflation_growth,tightness_lag1,4.679255626797998
+inflation_growth,previous_growth,4.679255626797998
