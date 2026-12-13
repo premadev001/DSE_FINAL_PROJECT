@@ -1,0 +1,10 @@
+dataset,step,rows_before,rows_after,note
+oews_national,Keep one o_group level,1403,831,kept o_group == 'detailed' to avoid SOC double counting
+oews_national,Document suppression & top-coding,831,831,"missing values kept as NaN and excluded per chart: a_median=22, a_pct10=5, a_pct90=50, tot_emp=0, loc_quotient=831"
+oews_national,Link SOC families to industries,831,154,"SOC 15, 13-2, 47-5 and 51 matched to Information, Finance, Mining and Manufacturing"
+oews_areas,Keep one o_group level,199014,186841,kept o_group == 'detailed' to avoid SOC double counting
+oews_areas,Document suppression & top-coding,186841,186841,"missing values kept as NaN and excluded per chart: a_median=3,226, a_pct10=2,129, a_pct90=6,781, tot_emp=3,760, loc_quotient=3,760"
+oews_areas,Link SOC families to industries,186841,27923,"SOC 15, 13-2, 47-5 and 51 matched to Information, Finance, Mining and Manufacturing"
+oews_national,Engineer spread features,154,154,"spread_ratio, dollar_gap, pay_skew; 1 top-coded occupations flagged"
+oews_areas,Join national medians,27923,27923,Metro Pay Premium = 100 x (area median - national median) / national median
+oews_areas,Employment floor,27923,5330,tot_emp >= 500 with valid loc_quotient and median for scatter plots

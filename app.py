@@ -2521,6 +2521,33 @@ TAB_BUILDERS = {
 
 }
 
+# ==========================================
+# 14b. ADDITIONAL VISUALIZATIONS (16-19)
+# OEWS range plot and bubble chart in a new
+# tab; violin plot added to Industry &
+# Geography; calendar heatmap added to
+# Labor Market Dynamics. See extras.py.
+# ==========================================
+
+import extras
+
+TAB_CONFIG.insert(
+    5,
+    ("Occupations (OEWS)", "occupations")
+)
+
+TAB_BUILDERS["occupations"] = extras.tab_occupations
+
+TAB_BUILDERS["geography"] = extras.extend(
+    tab_geography, extras.violin_section
+)
+
+TAB_BUILDERS["labor-market"] = extras.extend(
+    tab_labor_market, extras.heatmap_section
+)
+
+extras.register_callbacks(app)
+
 
 # ==========================================
 # 15. WEBSITE HEADER
@@ -2574,7 +2601,7 @@ def build_header():
 
             html.Span("5 research questions"),
 
-            html.Span("15 visualizations")
+            html.Span("19 visualizations")
 
         ], className="hero-tags")
 
