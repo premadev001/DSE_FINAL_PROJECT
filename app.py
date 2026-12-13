@@ -379,6 +379,20 @@ def year_slider(component_id):
 
 def graph_card(number, description):
 
+    heights = {
+        1: 680,
+        5: 650,
+        6: 650,
+        7: 620,
+        10: 680,
+        12: 650,
+        13: 680,
+        14: 650,
+        15: 620
+    }
+
+    height = heights.get(number, 600)
+
     return html.Div([
 
         html.Div(
@@ -392,51 +406,104 @@ def graph_card(number, description):
         ),
 
         dcc.Loading(
-
             children=dcc.Graph(
-
                 id=f"chart-{number:02d}",
-
                 responsive=True,
 
+                style={
+                    "height": f"{height}px",
+                    "width": "100%"
+                },
+
                 config={
-
                     "displaylogo": False,
-
                     "scrollZoom": True,
-
                     "responsive": True,
-
                     "toImageButtonOptions": {
-
                         "format": "png",
-
                         "filename":
                             f"wage_landscape_chart_{number:02d}",
-
                         "scale": 2
-
                     }
-
                 }
-
             ),
 
-            type="circle"
+            parent_style={
+                "height": f"{height}px",
+                "width": "100%"
+            },
 
+            type="circle"
         ),
 
-        # Dynamic written insights will
-        # be implemented in Phase 10.
         html.Div(
-
             id=f"insight-{number:02d}",
-
             className="chart-insight"
-
         )
 
     ], className="chart-card")
+
+
+# def graph_card(number, description):
+
+#     return html.Div([
+
+#         html.Div(
+#             f"VISUALIZATION {number:02d}",
+#             className="chart-number"
+#         ),
+
+#         html.P(
+#             description,
+#             className="chart-description"
+#         ),
+
+#         dcc.Loading(
+
+#             children=dcc.Graph(
+
+#                 id=f"chart-{number:02d}",
+
+#                 responsive=True,
+
+#                 config={
+
+#                     "displaylogo": False,
+
+#                     "scrollZoom": True,
+
+#                     "responsive": True,
+
+#                     "toImageButtonOptions": {
+
+#                         "format": "png",
+
+#                         "filename":
+#                             f"wage_landscape_chart_{number:02d}",
+
+#                         "scale": 2
+
+#                     }
+
+#                 }
+
+#             ),
+
+#             type="circle"
+
+#         ),
+
+#         # Dynamic written insights will
+#         # be implemented in Phase 10.
+#         html.Div(
+
+#             id=f"insight-{number:02d}",
+
+#             className="chart-insight"
+
+#         )
+
+#     ], className="chart-card")
 
 
 # ==========================================
