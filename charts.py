@@ -210,7 +210,9 @@ def style_chart(
             "font": {
                 "size": 19,
                 "color": NAVY
-            }
+            },
+            "y": 0.98,
+            "yanchor": "top",
         },
 
         template="plotly_white",
@@ -230,18 +232,29 @@ def style_chart(
         height=height,
 
         margin={
-            "l": 65,
-            "r": 40,
-            "t": 85,
-            "b": 105
+            "l": 75,
+            "r": 55,
+            "t": 150,
+            "b": 155
         },
+
+        # legend={
+        #     "orientation": "h",
+        #     "yanchor": "bottom",
+        #     "y": 1.02,
+        #     "xanchor": "right",
+        #     "x": 1
+        # },
 
         legend={
             "orientation": "h",
             "yanchor": "bottom",
-            "y": 1.02,
-            "xanchor": "right",
-            "x": 1
+            "y": 1.03,
+            "xanchor": "left",
+            "x": 0,
+            "font": {
+                "size": 11
+            }
         },
 
         hoverlabel={
@@ -263,7 +276,9 @@ def style_chart(
 
         x=0,
 
-        y=-0.23,
+        y=0,
+        yshift=-120,
+        yanchor="bottom",
 
         xanchor="left",
 
@@ -1628,7 +1643,7 @@ def chart_08_residuals(
 
         ),
 
-        annotation_position="top left"
+        annotation_position="bottom right"
 
     )
 
