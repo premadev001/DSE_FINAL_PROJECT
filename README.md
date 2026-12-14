@@ -103,11 +103,24 @@ OEWS preparation steps (logged in `data/processed/oews_cleaning_log.csv`): one `
 
 Note: the course starter script reads only the first Excel sheet in the OEWS metro archive (the nonmetropolitan sheet). `fetch_oews.py` reads every sheet so metropolitan areas are included.
 
-## Team
+#### Team Contributions
 
-- [Team member 1]
-- [Team member 2]
-- [Team member 3]
+**Nawal Chishty — Data Collection and Preparation**
+
+- Collecting BLS wage, employment, and geographic datasets.
+- Performing data cleaning, preprocessing, and feature engineering.
+
+**Most Afroz — Statistical Analysis and Machine Learning**
+
+- Conducting statistical analysis to address research questions.
+- Developing, training, and evaluating wage prediction models.
+
+**Prema Dev — Dashboard Development and Visualization**
+
+- Developing the interactive dashboard using Plotly Dash.
+- Implementing interactive charts, research insights, and prediction interfaces.
+- Testing and deploying the web application using Google Cloud.
+
 
 ## Data Sources
 
