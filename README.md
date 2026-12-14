@@ -117,8 +117,7 @@ Note: the course starter script reads only the first Excel sheet in the OEWS met
 
 **Prema Dev — Dashboard Development and Visualization**
 
-- Developing the interactive dashboard using Plotly Dash.
-- Implementing interactive charts, research insights, and prediction interfaces.
+- Developing an interactive dashboard using Plotly Dash, integrating dynamic charts, research insights, and prediction interfaces.
 - Testing and deploying the web application using Google Cloud.
 
 
